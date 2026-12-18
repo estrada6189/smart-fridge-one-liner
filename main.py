@@ -7,9 +7,8 @@ defaulting to /output/entry.txt.
 import os
 
 LINE = (
-    "Family update, 2 AM, fourth opening: he took Dad's last slice of "
-    "pizza, put the empty box back, and closed me gently like that made "
-    "it a secret."
+    "2 AM, fourth opening: he took Dad's last slice, put the empty box "
+    "back, and closed me gently like that made it a secret."
 )
 
 

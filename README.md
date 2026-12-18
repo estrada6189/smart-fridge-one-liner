@@ -6,9 +6,9 @@
 
 An entry for the [What Your Smart Fridge Judges You For at 2 AM](https://make.fun/bounty/u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054) bounty on make.fun: the one sentence a smart fridge sends to the family group chat after watching someone open its door for the fourth time at 2 AM.
 
-> Family update, 2 AM, fourth opening: he took Dad's last slice of pizza, put the empty box back, and closed me gently like that made it a secret.
+> 2 AM, fourth opening: he took Dad's last slice, put the empty box back, and closed me gently like that made it a secret.
 
-**Verified character count: 144 characters** (single line, within the gate's 1-180 limit).
+**Verified character count: 120 characters** (single line, within the gate's 1-180 limit).
 
 ## Explanation
 
